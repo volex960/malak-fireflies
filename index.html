@@ -134,8 +134,8 @@ function draw(){
  // particles
  for(const p of S.parts){g.globalAlpha=Math.max(0,p.l);g.fillStyle=p.col;g.beginPath();g.arc(p.x,p.y,p.r,0,7);g.fill()}g.globalAlpha=1;
  // HUD
- txt('النقاط: '+S.score,90,44,32,'#f5e9c8','right','#3d3555');
- txt('أفضل: '+S.best,90,84,24,'rgba(245,233,200,.8)','right');
+ txt('النقاط: '+S.score,80,44,32,'#f5e9c8','left','#3d3555');
+ txt('أفضل: '+S.best,80,84,24,'rgba(245,233,200,.8)','left');
  if(S.mode==='play'){
   const w=260,x=VW/2-w/2;rr(x,26,w,20,10);g.fillStyle='rgba(0,0,0,.35)';g.fill();rr(x+3,29,(w-6)*Math.max(0,S.time/45),14,7);g.fillStyle=S.time<6?'#e26a5a':'#d4f79a';g.fill();
   if(S.combo>=2)txt('x'+Math.min(S.combo,4)+' كومبو!',VW-100,52,30,'#ffd75e','center','#3d3555');
